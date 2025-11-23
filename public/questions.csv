@@ -1,0 +1,101 @@
+Question_id,Concept,Difficulty,Question,CorrectAnswer, Wrong1, Wrong2, Wrong3
+1,Earning & Income,Easy,What is the money you earn from a job called?,Income,Expense,Interest,Withdrawal
+2,Earning & Income,Easy,What is the total amount of money earned before taxes are taken out?,Gross Pay,Net Pay,Profit,Commission
+3,Earning & Income,Easy,What is the money you receive after all taxes and deductions?,Net Pay,Gross Pay,Liability,Overtime
+4,Earning & Income,Easy,The lowest amount per hour a worker can legally be paid is the...?,Minimum Wage,Net Pay,Overdraft,Sales Tax
+5,Earning & Income,Easy,A list of your job skills and work experience is a...?,Resume,Budget,Receipt,Check
+6,Earning & Income,Medium,"A fixed payment for regular work, usually every two weeks or monthly, is a...?",Salary,Wage,Tip,Debit
+7,Earning & Income,Medium,Money paid to you for working extra hours is called...?,Overtime,Commission,Allowance,Principal
+8,Earning & Income,Medium,A payment based on a percentage of sales you make is called...?,Commission,Overtime,Premium,Deduction
+9,Earning & Income,Hard,What are deductions taken out of a paycheck used for?,Taxes,Entertainment,Groceries,Impulse Buys
+10,Earning & Income,Hard,What form lists an employee's annual income and taxes withheld?,W-2 Form,Resume,ATM Card,Policy
+11,Budgeting & Expenses,Easy,"What are things you must have to survive (food, shelter)?",Needs,Wants,Luxuries,Savings
+12,Budgeting & Expenses,Easy,"What are non-essential items you desire, but can live without?",Wants,Needs,Investments,Deposits
+13,Budgeting & Expenses,Easy,What is a plan for how you will spend and save your money?,Budget,Receipt,Tax Form,Credit Limit
+14,Budgeting & Expenses,Easy,What do you call an expense that changes each month (like food or electricity)?,Variable Expense,Fixed Expense,Income,Net Worth
+15,Budgeting & Expenses,Easy,A payment that is the same amount every month (like rent) is a...?,Fixed Expense,Variable Expense,Impulse Buy,Interest Rate
+16,Budgeting & Expenses,Medium,Buying something without planning to is called an...?,Impulse Purchase,Investment,Budgeting,Diversification
+17,Budgeting & Expenses,Medium,Needs and wants should be listed in order of importance. This is called...?,Prioritizing,Saving,Investing,Deducting
+18,Budgeting & Expenses,Medium,A written record of money you earn and spend is called a...?,Tracking Log,Credit Score,Resume,PIN
+19,Budgeting & Expenses,Medium,"When expenses are greater than income, you have a...?",Deficit,Surplus,Balanced Budget,Premium
+20,Budgeting & Expenses,Medium,"When income is greater than expenses, you have a...?",Surplus,Deficit,Variable Expense,Liability
+21,Budgeting & Expenses,Hard,The wise choice you give up when you choose to buy something else is the...?,Opportunity Cost,Discount,Income,Asset
+22,Budgeting & Expenses,Hard,The money left over after all deductions and expenses are paid is called...?,Discretionary Income,Gross Income,Taxes,Net Pay
+23,Budgeting & Expenses,Hard,What is the basic rule of budgeting that means spending less than you earn?,Live Within Your Means,Max Out Credit Cards,Buy Everything Now,Ignore All Bills
+24,Budgeting & Expenses,Hard,Setting aside money for unplanned events like a car repair is an...?,Emergency Fund,Investment Account,Retirement Plan,Tax Refund
+25,Budgeting & Expenses,Hard,"What is the total cost of owning an item, including maintenance and repairs?",Total Cost of Ownership,Purchase Price,Discount Price,APR
+26,Saving & Investing,Easy,Money you put away for future use is known as...?,Savings,Debt,Loan,Expense
+27,Saving & Investing,Easy,The goal of saving money first before spending is often called...?,Pay Yourself First,Pay the Bank First,Spend It All Now,Prioritizing
+28,Saving & Investing,Easy,Money set aside for big purchases that are several years away (like college) is a...?,Long-Term Goal,Short-Term Goal,Impulse Buy,Fixed Expense
+29,Saving & Investing,Medium,What is the extra money a bank pays you for keeping your money in a savings account?,Interest,Credit,Budget,Claim
+30,Saving & Investing,Medium,"To make your money grow, you can put it into stocks or bonds. This is called...?",Investing,Spending,Borrowing,Deducting
+31,Saving & Investing,Medium,What is the chance of losing money on an investment?,Risk,Return,Premium,Liquidity
+32,Saving & Investing,Medium,What is buying a small piece of ownership in a company called?,Stock,Bond,Mutual Fund,Deductible
+33,Saving & Investing,Medium,What is a loan you give to a government or company?,Bond,Stock,Debit Card,Resume
+34,Saving & Investing,Medium,The ability of your money to be quickly turned into cash is called...?,Liquidity,Inflation,Diversification,Net Worth
+35,Saving & Investing,Hard,What is the term for earning interest on both your original money and previous interest?,Compound Interest,Simple Interest,Inflation,Premium
+36,Saving & Investing,Hard,What term describes the loss of buying power as prices rise over time?,Inflation,Interest,Income,Discount
+37,Saving & Investing,Hard,The act of spreading investments across different types to reduce risk is...?,Diversification,Liquidity,Inflation,Prioritizing
+38,Saving & Investing,Hard,What is the profit or loss you make when you sell an asset?,Capital Gain/Loss,Interest Rate,Premium,Credit Score
+39,Saving & Investing,Hard,A place that pools money from many investors to buy a variety of stocks or bonds is a...?,Mutual Fund,Checking Account,Credit Union,ATM
+40,Saving & Investing,Hard,What principle states that a dollar today is worth more than a dollar tomorrow?,Time Value of Money,Inflation,Compound Interest,Risk Management
+41,Banking & Credit,Easy,What do you get from a bank when you put money into your account?,Deposit,Withdrawal,Loan,Check
+42,Banking & Credit,Easy,Using your debit card at an ATM to take cash out is called a...?,Withdrawal,Deposit,Transfer,Service Fee
+43,Banking & Credit,Easy,Which account is best for everyday spending using a debit card?,Checking Account,Savings Account,Investment Account,Mutual Fund
+44,Banking & Credit,Easy,A card that takes money directly out of your bank account is a...?,Debit Card,Credit Card,Gift Card,PIN Card
+45,Banking & Credit,Easy,Borrowing money you promise to pay back later is called...?,Credit,Deposit,Budget,Income
+46,Banking & Credit,Medium,"Money borrowed that you must pay back, usually with interest, is a...?",Loan,Gift,Refund,Liability
+47,Banking & Credit,Medium,A card that lets you buy now and pay the money back later is a...?,Credit Card,Debit Card,ATM Card,Stock Card
+48,Banking & Credit,Medium,What is the total amount of money you owe to others called?,Debt,Income,Asset,Interest
+49,Banking & Credit,Medium,The fee charged when you don't have enough money in your account to cover a payment is...?,Overdraft Fee,Interest Rate,Monthly Premium,Sales Tax
+50,Banking & Credit,Medium,A monthly charge for using a bank account is a...?,Service Fee,Interest Rate,Premium,Deduction
+51,Banking & Credit,Medium,What is a document that tells your bank to pay a specific amount of money?,Check,Receipt,Budget,W-2 Form
+52,Banking & Credit,Medium,The price you pay to borrow money is the...?,Interest Rate,Deposit,Annual Fee,Net Pay
+53,Banking & Credit,Medium,A financial institution owned by its members is a...?,Credit Union,Commercial Bank,Investment Firm,Stock Market
+54,Banking & Credit,Hard,A measure of how likely you are to repay a loan is called your...?,Credit Score,Net Worth,Savings Rate,Risk Management
+55,Banking & Credit,Hard,What is the part of the loan that is the original amount borrowed?,Principal,Interest,Minimum Payment,Credit Limit
+56,Banking & Credit,Hard,The maximum amount of money you are allowed to borrow on a credit card is the...?,Credit Limit,Minimum Payment,APR,Principal
+57,Banking & Credit,Hard,What does APR stand for in terms of credit?,Annual Percentage Rate,Always Pay Right,Asset Planning Ratio,Account Payment Risk
+58,Banking & Credit,Hard,A person or company you owe money to is a...?,Creditor,Debtor,Co-signer,Investor
+59,Banking & Credit,Hard,A person who agrees to pay back a loan if the borrower cannot is a...?,Co-signer,Creditor,Debtor,Beneficiary
+60,Banking & Credit,Hard,The electronic movement of money from one bank account to another is an...?,EFT (Electronic Funds Transfer),ATM,Overdraft,Compound Interest
+61,Financial Safety,Easy,What is the first thing you should do if you lose your debit card?,Call the bank immediately,Check your savings,Wait a few days,Buy a new card
+62,Financial Safety,Easy,What should you do with old financial documents?,Shred them,Throw them in the trash,Keep them forever,Recycle them
+63,Financial Safety,Easy,What is the best action if someone asks for your password or PIN?,Never share it,Write it down,Tell a friend,Change it later
+64,Financial Safety,Easy,A small number used to access your bank account at an ATM is a...?,PIN (Personal Identification Number),CVV,Routing Number,Zip Code
+65,Financial Safety,Medium,What kind of websites should you only use for online purchases?,Secure (https://),Non-secure (http://),Social Media,Advertisement sites
+66,Financial Safety,Medium,What is a good way to check your purchases and prevent fraud?,Review bank statements,Ignore emails,Share your PIN,Pay cash only
+67,Financial Safety,Medium,The security number on the back of a credit/debit card is the...?,CVV (Card Verification Value),PIN,Account Number,Zip Code
+68,Financial Safety,Medium,Protecting your private information to prevent theft is called...?,Identity Protection,Budgeting,Investing,Diversification
+69,Financial Safety,Hard,What is it called when someone illegally uses your personal information for profit?,Identity Theft,Phishing,Fraud,Overdraft
+70,Financial Safety,Hard,The act of using a fake email to try and steal your personal information is called...?,Phishing,Budgeting,Diversification,Prioritizing
+71,Insurance & Risk,Easy,"What is the possibility of injury, loss, or damage called?",Risk,Reward,Return,Deposit
+72,Insurance & Risk,Easy,Insurance that covers medical expenses and injuries is called...?,Health Insurance,Homeowner's Insurance,Life Insurance,Auto Insurance
+73,Insurance & Risk,Easy,Insurance that protects you from financial loss if your car is damaged or stolen is...?,Auto Insurance,Health Insurance,Life Insurance,Renter's Insurance
+74,Insurance & Risk,Easy,The money paid to an insurance company to protect against risk is a...?,Premium,Deductible,Policy,Claim
+75,Insurance & Risk,Medium,What is the written agreement for coverage between you and the insurance company?,Policy,Premium,Claim,Budget
+76,Insurance & Risk,Medium,What type of insurance protects the things inside a rental home or apartment?,Renter's Insurance,Homeowner's Insurance,Life Insurance,Auto Insurance
+77,Insurance & Risk,Medium,A request for payment submitted to an insurance company after a loss is a...?,Claim,Premium,Deductible,Policy
+78,Insurance & Risk,Medium,This insurance pays a sum of money to your family upon your death.,Life Insurance,Auto Insurance,Disability Insurance,Renter's Insurance
+79,Insurance & Risk,Hard,What is the amount you pay out of pocket before insurance covers the rest of the cost?,Deductible,Premium,Policy,Claim
+80,Insurance & Risk,Hard,"What is the common term for ""spreading out the risk""?",Risk Management,Risk Ignorance,Risk Taking,Financial Planning
+81,Financial Decisions,Easy,What is the benefit of buying an item on sale or with a coupon?,Saving Money,Spending More,Increasing Debt,Raising Net Worth
+82,Financial Decisions,Easy,"What is something you own that has value (like a house, car, or savings)?",Asset,Liability,Debt,Expense
+83,Financial Decisions,Easy,The act of giving money or goods to a charity or cause?,Donating,Investing,Borrowing,Deducting
+84,Financial Decisions,Easy,What is a good financial habit to start early in life?,Saving Regularly,Maxing out debt,Ignoring bills,Impulse Buying
+85,Financial Decisions,Medium,"What is the process of figuring out the best way to spend, save, and invest money is...?",Financial Planning,Overspending,Impulse Buying,Phishing
+86,Financial Decisions,Medium,Being responsible and dependable with money is known as being...?,Fiscally Responsible,Budget Deficit,Financially Illiterate,Credit Limit
+87,Financial Decisions,Medium,"Comparing the price per unit (e.g., price per ounce) of different brands is called...?",Unit Pricing,Discounting,Impulse Buying,Net Pay
+88,Financial Decisions,Medium,The value of all your assets minus all your liabilities (debts) is your...?,Net Worth,Gross Pay,Credit Score,Principal
+89,Financial Decisions,Hard,What should you review closely before signing any loan or credit agreement?,Terms and Conditions,Price Tag,Advertisements,Social Media
+90,Financial Decisions,Hard,What is the result when you pay more in interest over time than the original price of an item?,Higher Total Cost,Lower Total Cost,No Change,Deficit
+91,Taxes & Government,Easy,Money collected by the government to pay for public services is called...?,Taxes,Income,Interest,Credit
+92,Taxes & Government,Easy,What is the main type of tax taken out of most people's paychecks?,Income Tax,Sales Tax,Property Tax,Excise Tax
+93,Taxes & Government,Easy,What does the government use taxes for?,"Public Services (Roads, Schools)",Personal Vacations,Stock Market Investing,Debt Repayment Only
+94,Taxes & Government,Easy,A tax added to the price of goods and services at the time of purchase is a...?,Sales Tax,Income Tax,Property Tax,FICA Tax
+95,Taxes & Government,Medium,A tax based on the value of land and buildings is called...?,Property Tax,Sales Tax,Income Tax,Excise Tax
+96,Taxes & Government,Medium,Who is responsible for paying taxes?,All working citizens,Only business owners,Only the rich,Only the government
+97,Taxes & Government,Medium,A form you fill out to determine how much income tax is taken from your paycheck is a...?,W-4 Form,W-2 Form,Resume,Check
+98,Taxes & Government,Hard,What is the national tax system used to fund Social Security and Medicare called?,FICA Tax,Sales Tax,Property Tax,Excise Tax
+99,Taxes & Government,Hard,A percentage of money collected on purchased items that goes to the state or city is...?,Excise Tax,FICA Tax,Income Tax,Property Tax
+100,Taxes & Government,Hard,The official process of filing your tax forms with the government is called...?,Filing a Tax Return,Paying Your Bills,Budgeting,Investing
